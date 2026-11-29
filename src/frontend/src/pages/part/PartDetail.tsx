@@ -688,7 +688,7 @@ export default function PartDetail() {
 
   const partActions = useMemo(() => {
     return [
-      <AdminButton model={ModelType.part} id={part.pk} />,
+      <AdminButton key='adminbutton-1' model={ModelType.part} id={part.pk} />,
       <StarredToggleButton
         key='starred_change'
         instance={part}
@@ -699,6 +699,7 @@ export default function PartDetail() {
       />,
       ...featureActions,
       <ActionDropdown
+        key='actiondropdown-1'
         tooltip={t`Stock Actions`}
         icon={<IconPackages />}
         hidden={part.virtual || !user.hasViewRole(UserRoles.stock)}
@@ -726,6 +727,7 @@ export default function PartDetail() {
         ]}
       />,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Part Actions`}
         actions={[
           DuplicateItemAction({

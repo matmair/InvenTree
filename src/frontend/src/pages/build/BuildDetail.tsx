@@ -488,6 +488,7 @@ export default function BuildDetail() {
 
     return [
       <PrimaryActionButton
+        key='primaryactionbutton-1'
         title={t`Issue Order`}
         icon='issue'
         hidden={!canIssue}
@@ -495,15 +496,17 @@ export default function BuildDetail() {
         onClick={issueOrder.open}
       />,
       <PrimaryActionButton
+        key='primaryactionbutton-2'
         title={t`Complete Order`}
         icon='complete'
         hidden={!canComplete}
         color='green'
         onClick={completeOrder.open}
       />,
-      <AdminButton model={ModelType.build} id={build.pk} />,
+      <AdminButton key='adminbutton-1' model={ModelType.build} id={build.pk} />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Build Order Actions`}
         actions={[
           EditItemAction({
@@ -536,6 +539,7 @@ export default function BuildDetail() {
       ? []
       : [
           <StatusRenderer
+            key='statusrenderer-1'
             status={build.status_custom_key || build.status}
             type={ModelType.build}
             options={{ size: 'lg' }}

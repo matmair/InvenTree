@@ -316,7 +316,7 @@ export function BomTable({
               value={<Text>{substitutes.length}</Text>}
               title={t`Substitutes`}
               extra={substitutes.map((sub: any) => (
-                <RenderPart instance={sub.part_detail} />
+                <RenderPart key='renderpart-1' instance={sub.part_detail} />
               ))}
             />
           ) : (

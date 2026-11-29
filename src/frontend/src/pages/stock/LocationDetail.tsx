@@ -359,11 +359,16 @@ export default function Stock() {
 
   const locationActions = useMemo(
     () => [
-      <AdminButton model={ModelType.stocklocation} id={location.pk} />,
-      <LocateItemButton locationId={location.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.stocklocation}
+        id={location.pk}
+      />,
+      <LocateItemButton key='locateitembutton-1' locationId={location.pk} />,
       ...featureActions,
       stockAdjustActions.dropdown,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Location Actions`}
         actions={[
           EditItemAction({

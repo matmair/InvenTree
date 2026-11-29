@@ -128,9 +128,14 @@ export default function SupplierPartDetail() {
 
   const supplierPartActions = useMemo(() => {
     return [
-      <AdminButton model={ModelType.supplierpart} id={supplierPart.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.supplierpart}
+        id={supplierPart.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Supplier Part Actions`}
         actions={[
           DuplicateItemAction({
@@ -200,6 +205,7 @@ export default function SupplierPartDetail() {
   const badges: ReactNode[] = useMemo(() => {
     return [
       <DetailsBadge
+        key='detailsbadge-1'
         label={t`Inactive`}
         tooltip={t`This supplier part is inactive`}
         color='red'

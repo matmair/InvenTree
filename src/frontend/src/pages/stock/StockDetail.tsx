@@ -548,10 +548,15 @@ export default function StockDetail() {
     const canConvert = part?.variant_of || part?.is_template;
 
     return [
-      <AdminButton model={ModelType.stockitem} id={stockitem.pk} />,
-      <LocateItemButton stockId={stockitem.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.stockitem}
+        id={stockitem.pk}
+      />,
+      <LocateItemButton key='locateitembutton-1' stockId={stockitem.pk} />,
       ...featureActions,
       <ActionDropdown
+        key='actiondropdown-1'
         tooltip={t`Stock Operations`}
         icon={<IconPackages />}
         actions={[
@@ -595,6 +600,7 @@ export default function StockDetail() {
         ]}
       />,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Stock Item Actions`}
         actions={[
           DuplicateItemAction({
@@ -650,6 +656,7 @@ export default function StockDetail() {
       ? []
       : [
           <DetailsBadge
+            key='detailsbadge-1'
             color='yellow'
             label={t`In Production`}
             tooltip={t`This stock item is currently being built`}

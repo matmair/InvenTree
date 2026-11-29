@@ -202,6 +202,7 @@ export function UsedInTable({
   const tableActions = useMemo(() => {
     return [
       <ActionButton
+        key='actionbutton-1'
         tooltip={t`Replace Component`}
         icon={<IconReplace />}
         color='blue'

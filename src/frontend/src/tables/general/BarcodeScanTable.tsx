@@ -89,6 +89,7 @@ export default function BarcodeScanTable({
   const tableActions = useMemo(() => {
     return [
       <ActionButton
+        key='actionbutton-1'
         disabled={!table.hasSelectedRecords}
         icon={<IconTrash />}
         color='red'

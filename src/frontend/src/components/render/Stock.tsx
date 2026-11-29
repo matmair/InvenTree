@@ -35,7 +35,7 @@ export function RenderStockLocation(
         zIndex={10000}
         icon='sitemap'
         title={t`Location`}
-        extra={[<Text>{instance.pathstring}</Text>]}
+        extra={[<Text key='text-1'>{instance.pathstring}</Text>]}
       />
     </Group>
   );
@@ -135,7 +135,11 @@ export function RenderStockItem(
           zIndex={10000}
           icon='sitemap'
           title={t`Location`}
-          extra={[<Text size='xs'>{location.pathstring}</Text>]}
+          extra={[
+            <Text key='text-2' size='xs'>
+              {location.pathstring}
+            </Text>
+          ]}
         />
       )}
     </Group>

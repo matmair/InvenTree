@@ -250,6 +250,7 @@ export function PartListTable({
   const tableActions = useMemo(() => {
     return [
       <ActionDropdown
+        key='actiondropdown-1'
         tooltip={t`Part Actions`}
         icon={<InvenTreeIcon icon='part' />}
         disabled={!table.hasSelectedRecords}

@@ -155,6 +155,7 @@ export function StockLocationTable({ parentId }: Readonly<{ parentId?: any }>) {
 
     return [
       <ActionDropdown
+        key='actiondropdown-1'
         tooltip={t`Location Actions`}
         icon={<InvenTreeIcon icon='location' />}
         disabled={!table.hasSelectedRecords}

@@ -114,7 +114,7 @@ export function RenderPartCategory(
         zIndex={10000}
         icon='sitemap'
         title={t`Category`}
-        extra={[<Text>{instance.pathstring}</Text>]}
+        extra={[<Text key='text-1'>{instance.pathstring}</Text>]}
       />
     </Group>
   );

@@ -175,6 +175,7 @@ function GenericParameterFilter(props: ParameterFilterProps) {
       {Object.keys(props.filters).map((operator) => {
         return (
           <GenericFilterRow
+            key='genericfilterrow-1'
             props={props}
             value={props.filters[operator] ?? ''}
             operator={operator}

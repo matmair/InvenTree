@@ -176,6 +176,7 @@ export default function TransferOrderDetail() {
       ? []
       : [
           <StatusRenderer
+            key='statusrenderer-1'
             status={order.status_custom_key || order.status}
             type={ModelType.transferorder}
             options={{ size: 'lg' }}
@@ -276,6 +277,7 @@ export default function TransferOrderDetail() {
 
     return [
       <PrimaryActionButton
+        key='primaryactionbutton-1'
         title={t`Issue Order`}
         icon='issue'
         hidden={!canIssue}
@@ -283,15 +285,21 @@ export default function TransferOrderDetail() {
         onClick={() => issueOrder.open()}
       />,
       <PrimaryActionButton
+        key='primaryactionbutton-2'
         title={t`Complete Order`}
         icon='complete'
         hidden={!canComplete}
         color='green'
         onClick={() => completeOrder.open()}
       />,
-      <AdminButton model={ModelType.transferorder} id={order.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.transferorder}
+        id={order.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Order Actions`}
         actions={[
           EditItemAction({

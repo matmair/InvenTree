@@ -334,6 +334,7 @@ export default function SalesOrderAllocationTable({
     return [
       stockAdjustActions.dropdown,
       <ActionButton
+        key='actionbutton-1'
         tooltip={t`Assign to shipment`}
         icon={<IconTruckDelivery />}
         onClick={() => {

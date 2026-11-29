@@ -142,6 +142,7 @@ export function PartCategoryTable({ parentId }: Readonly<{ parentId?: any }>) {
 
     return [
       <ActionDropdown
+        key='actiondropdown-1'
         tooltip={t`Category Actions`}
         icon={<InvenTreeIcon icon='category' />}
         disabled={!table.hasSelectedRecords}

@@ -299,6 +299,7 @@ export default function SalesOrderDetail() {
 
     return [
       <PrimaryActionButton
+        key='primaryactionbutton-1'
         title={t`Issue Order`}
         icon='issue'
         hidden={!canIssue}
@@ -306,6 +307,7 @@ export default function SalesOrderDetail() {
         onClick={issueOrder.open}
       />,
       <PrimaryActionButton
+        key='primaryactionbutton-2'
         title={t`Ship Order`}
         icon='deliver'
         hidden={!canShip}
@@ -313,15 +315,21 @@ export default function SalesOrderDetail() {
         onClick={shipOrder.open}
       />,
       <PrimaryActionButton
+        key='primaryactionbutton-3'
         title={t`Complete Order`}
         icon='complete'
         hidden={!canComplete}
         color='green'
         onClick={completeOrder.open}
       />,
-      <AdminButton model={ModelType.salesorder} id={order.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.salesorder}
+        id={order.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Order Actions`}
         actions={[
           EditItemAction({

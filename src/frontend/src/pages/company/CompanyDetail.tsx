@@ -227,9 +227,14 @@ export default function CompanyDetail(props: Readonly<CompanyDetailProps>) {
 
   const companyActions = useMemo(() => {
     return [
-      <AdminButton model={ModelType.company} id={company.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.company}
+        id={company.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Company Actions`}
         actions={[
           EditItemAction({
@@ -252,6 +257,7 @@ export default function CompanyDetail(props: Readonly<CompanyDetailProps>) {
   const badges: ReactNode[] = useMemo(() => {
     return [
       <DetailsBadge
+        key='detailsbadge-1'
         label={t`Inactive`}
         tooltip={t`This company is inactive`}
         color='red'

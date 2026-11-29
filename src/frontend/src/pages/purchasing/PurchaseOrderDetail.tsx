@@ -256,6 +256,7 @@ export default function PurchaseOrderDetail() {
 
     return [
       <PrimaryActionButton
+        key='primaryactionbutton-1'
         title={t`Issue Order`}
         icon='issue'
         hidden={!canIssue}
@@ -263,15 +264,21 @@ export default function PurchaseOrderDetail() {
         onClick={issueOrder.open}
       />,
       <PrimaryActionButton
+        key='primaryactionbutton-2'
         title={t`Complete Order`}
         icon='complete'
         hidden={!canComplete}
         color='green'
         onClick={completeOrder.open}
       />,
-      <AdminButton model={ModelType.purchaseorder} id={order.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.purchaseorder}
+        id={order.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
+        key='optionsactiondropdown-1'
         tooltip={t`Order Actions`}
         actions={[
           EditItemAction({
@@ -306,6 +313,7 @@ export default function PurchaseOrderDetail() {
       ? []
       : [
           <StatusRenderer
+            key='statusrenderer-1'
             status={order.status_custom_key || order.status}
             type={ModelType.purchaseorder}
             options={{ size: 'lg' }}

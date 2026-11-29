@@ -340,7 +340,11 @@ export function PathColumn(props: TableColumnProps): TableColumn {
           value={<Text size='sm'>{instance.name}</Text>}
           icon='sitemap'
           title={props.title?.toLocaleString() ?? t`Path`}
-          extra={[<Text size='sm'>{instance.pathstring}</Text>]}
+          extra={[
+            <Text key='text-1' size='sm'>
+              {instance.pathstring}
+            </Text>
+          ]}
         />
       );
     }
@@ -607,7 +611,7 @@ export function UserColumn(props: TableColumnProps): TableColumn {
       const instance = resolveItem(record, props.accessor ?? 'user_detail');
       if (instance) {
         const extra: ReactNode[] = [
-          <Text size='sm'>
+          <Text key='text-2' size='sm'>
             {instance.first_name} {instance.last_name}
           </Text>
         ];

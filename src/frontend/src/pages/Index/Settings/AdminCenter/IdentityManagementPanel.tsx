@@ -101,7 +101,7 @@ function ScimManagementPanel() {
   const scimTableData = useMemo(
     () => [
       [
-        <Trans>Status</Trans>,
+        <Trans key='trans-1'>Status</Trans>,
         data?.enabled ? (
           <Badge color='green'>
             <Trans>Enabled</Trans>
@@ -113,14 +113,17 @@ function ScimManagementPanel() {
         )
       ],
       [
-        <Trans>Base URL</Trans>,
-        <Group gap='xs' wrap='nowrap'>
+        <Trans key='trans-2'>Base URL</Trans>,
+        <Group key='group-1' gap='xs' wrap='nowrap'>
           <Code>{data?.base_url}</Code>
           <CopyButton value={data?.base_url} />
         </Group>
       ],
-      [<Trans>Secret Generated</Trans>, data?.secret_generated ?? '-'],
-      [<Trans>Last Used</Trans>, data?.last_used ?? '-']
+      [
+        <Trans key='trans-3'>Secret Generated</Trans>,
+        data?.secret_generated ?? '-'
+      ],
+      [<Trans key='trans-4'>Last Used</Trans>, data?.last_used ?? '-']
     ],
     [data?.enabled, data?.base_url, data?.secret_generated, data?.last_used]
   );
@@ -530,11 +533,14 @@ function SSOManagementPanel() {
           <Text>{t`Register these URLs with your SAML identity provider.`}</Text>
           <Table
             data={{
-              head: [<Trans>Endpoint</Trans>, <Trans>URL</Trans>],
+              head: [
+                <Trans key='trans-5'>Endpoint</Trans>,
+                <Trans key='trans-6'>URL</Trans>
+              ],
               body: [
-                [<Trans>ACS</Trans>, samlUrls?.acs],
-                [<Trans>SLS</Trans>, samlUrls?.sls],
-                [<Trans>Metadata</Trans>, samlUrls?.metadata]
+                [<Trans key='trans-7'>ACS</Trans>, samlUrls?.acs],
+                [<Trans key='trans-8'>SLS</Trans>, samlUrls?.sls],
+                [<Trans key='trans-9'>Metadata</Trans>, samlUrls?.metadata]
               ]
             }}
           />
@@ -621,22 +627,25 @@ function OAuthCredentialsModal({
           withTableBorder
           withColumnBorders
           data={{
-            head: [<Trans>Field</Trans>, <Trans>Value</Trans>],
+            head: [
+              <Trans key='trans-10'>Field</Trans>,
+              <Trans key='trans-11'>Value</Trans>
+            ],
             body: [
               [
-                <Text fw={600} size='sm'>
+                <Text key='text-1' fw={600} size='sm'>
                   <Trans>Client ID</Trans>
                 </Text>,
-                <Group justify='space-between' wrap='nowrap'>
+                <Group key='group-2' justify='space-between' wrap='nowrap'>
                   <Code block>{client.client_id ?? '-'}</Code>
                   <CopyButton value={client.client_id ?? ''} />
                 </Group>
               ],
               [
-                <Text fw={600} size='sm'>
+                <Text key='text-2' fw={600} size='sm'>
                   <Trans>Client Secret</Trans>
                 </Text>,
-                <Group justify='space-between' wrap='nowrap'>
+                <Group key='group-3' justify='space-between' wrap='nowrap'>
                   <Code block>{client.client_secret ?? '-'}</Code>
                   <CopyButton value={client.client_secret ?? ''} />
                 </Group>

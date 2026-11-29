@@ -127,7 +127,7 @@ function HoverNameBadge(data: any, type: BadgeType) {
           data.username,
           getDetailUrl(ModelType.user, data.pk, true),
           data?.image,
-          <Stack gap='xs'>
+          <Stack key='stack-1' gap='xs'>
             {data.email}
             <Group gap='xs'>
               {data.is_superuser && <Badge color='red'>{t`Superuser`}</Badge>}

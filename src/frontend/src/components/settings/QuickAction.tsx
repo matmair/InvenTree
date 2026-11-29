@@ -30,7 +30,7 @@ interface ActionItem {
 
 function ActionGrid({ items }: { items: ActionItem[] }) {
   const slides = items.map((image) => (
-    <Paper shadow='xs' p='sm' withBorder>
+    <Paper key='paper-1' shadow='xs' p='sm' withBorder>
       <Group justify='space-between' wrap='nowrap'>
         <Stack>
           <Text>

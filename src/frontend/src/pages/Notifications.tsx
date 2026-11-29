@@ -70,6 +70,7 @@ export default function NotificationsPage() {
             ]}
             tableActions={[
               <ActionButton
+                key='actionbutton-1'
                 icon={<IconMailOpened />}
                 tooltip={t`Mark all as read`}
                 onClick={markAllAsRead}

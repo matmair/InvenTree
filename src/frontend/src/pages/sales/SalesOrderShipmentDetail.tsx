@@ -198,7 +198,11 @@ export default function SalesOrderShipmentDetail() {
           completeShipment.open();
         }}
       />,
-      <AdminButton model={ModelType.salesordershipment} id={shipment.pk} />,
+      <AdminButton
+        key='adminbutton-1'
+        model={ModelType.salesordershipment}
+        id={shipment.pk}
+      />,
       ...featureActions,
       <OptionsActionDropdown
         key='actions'
