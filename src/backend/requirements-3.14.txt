@@ -107,16 +107,16 @@ blessed==1.53.0 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-boto3==1.44.12 \
-    --hash=sha256:7459cd7a476eef9a5a8044f5cd6b2dfa47cef0fcb74aefa951e154c5102b1199 \
-    --hash=sha256:9f1cf241303edb523af912ebdc001e0563301d9ba8eef076d25fe9a8bfb6efaf
+boto3==1.44.13 \
+    --hash=sha256:879de3341ade5abc796bb5835130882f97a041f24f2bc4ee9bc1febd57cb2552 \
+    --hash=sha256:c3080e768d338da01228bdb937708a856a1f01d1a31d2ceaf5286a8f647e0624
     # via
     #   -c src/backend/requirements.txt
     #   django-anymail
     #   django-storages
-botocore==1.44.12 \
-    --hash=sha256:5806bb66bf167fa3172f4ddf78b088db9b22653702537b19969d02d2c3301ee5 \
-    --hash=sha256:d5df4cf868f2c4050999a0e6bc94e0a039017e719f4e27b2a8e87053856787b9
+botocore==1.44.13 \
+    --hash=sha256:9d7944b8c7f66c775756ae2ec26a4b903fa5c6f0aad1b58bf0d89e0a85913425 \
+    --hash=sha256:9e5684e0cccc012ac2eb6db0bbf89617af3f369251aa89b02193789007c043d3
     # via
     #   -c src/backend/requirements.txt
     #   boto3
@@ -638,9 +638,9 @@ defusedxml==0.7.1 \
     # via
     #   -c src/backend/requirements.txt
     #   python3-openid
-django==5.2.20 \
-    --hash=sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57 \
-    --hash=sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0
+django==6.1.3 \
+    --hash=sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290 \
+    --hash=sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
@@ -683,9 +683,9 @@ django-allauth[headless, mfa, openid, saml, socialaccount]==65.21.1 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-django-anymail[amazon-ses, postal]==15.1 \
-    --hash=sha256:299fb12a21ac4101e9706c2ade461d18deacbb6bc3750cfa6ca08aeea1fc9442 \
-    --hash=sha256:cb482b0e2b0aea665c83d49e3f13bb0673210aa0de285b1748a3b5e6277fc826
+django-anymail[amazon-ses, postal]==15.3 \
+    --hash=sha256:37b8731308a5f181d359a896ea8981d787936c37d1b95f473f514b0e648fbf8b \
+    --hash=sha256:b2a27c5129a3cedaebe93348839aa4776e238ddcd040ca4e0ae5f5bb15fb10a7
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
@@ -731,9 +731,9 @@ django-flags==5.3.0 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-django-fsm-2==4.2.4 \
-    --hash=sha256:0072be359520075eee4baead3873e5eb8f1700b4f91e41208058cbea0ceae9b9 \
-    --hash=sha256:0e395afd03ff504afd476e8568ca213aafc3324bd4e5427e5b3287f7b1e7d979
+django-fsm-2==4.3.0 \
+    --hash=sha256:1e47a4b29904c201df16a68208f8e337db826df1488670447d5d0ade87ae7d7f \
+    --hash=sha256:6f578e5dda9738418bef12b94d20bcbde4751f12fbf41f7c4bdf10bff5e616a7
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
@@ -1931,9 +1931,9 @@ pip-licenses==5.5.5 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-platformdirs==4.14.8 \
-    --hash=sha256:1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392 \
-    --hash=sha256:96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b
+platformdirs==4.14.9 \
+    --hash=sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d \
+    --hash=sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea
     # via
     #   -c src/backend/requirements.txt
     #   pint
@@ -2209,9 +2209,9 @@ python-barcode[images]==0.16.1 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-python-dateutil==2.9.0.post0 \
-    --hash=sha256:37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3 \
-    --hash=sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
+python-dateutil==4.0.0 \
+    --hash=sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c \
+    --hash=sha256:d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06
     # via
     #   -c src/backend/requirements.txt
     #   botocore
@@ -2224,9 +2224,9 @@ python-dotenv==1.2.4 \
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-python-fsutil==0.18.0 \
-    --hash=sha256:0d3836f8d3b728f1c53ba3db4f895215733976712931f47fb2c598106e1e07cb \
-    --hash=sha256:37d4bcff4f731fbc94566a1cc3f43817c0260d7c687d44f2ff535bb5c10c7985
+python-fsutil==0.19.0 \
+    --hash=sha256:20781f6441627962622224c08df196ed395ad648216237253c51a8ff02aeaf95 \
+    --hash=sha256:6c36f2d97d71b0c6cd3c58ccea622b2c78f97e708a76e37d85fd3d4d246b0e7c
     # via
     #   -c src/backend/requirements.txt
     #   django-maintenance-mode
@@ -2606,15 +2606,15 @@ s3transfer==0.19.3 \
     # via
     #   -c src/backend/requirements.txt
     #   boto3
-scim2-models==0.12.4 \
-    --hash=sha256:d219558358557a674e0a5b85f6d11cb2cd8cdf3182c4942df0956891be052e8e \
-    --hash=sha256:d3cfaafbe49d6daa61b63afe0f0536774e7543218eaa222164ccb95ecb8871aa
+scim2-models==0.12.7 \
+    --hash=sha256:cb6b0ef0bbb8e9310e9cd03643686f998cdcafe9d3545bac4da3d3a97c636551 \
+    --hash=sha256:da71f5f651940fb486149336bedc85d7f819c922b2b8c4ca82269c85dce91f2e
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
-sentry-sdk==2.77.0 \
-    --hash=sha256:23ae3aa73b440ad45f335a7e10218df73dce1a951d6e2743da7a03ad1f173870 \
-    --hash=sha256:994e09dc433129323511c424c31f6f1a3c7ae2950c7b224d3cdea85d7b20d11e
+sentry-sdk==3.0.1 \
+    --hash=sha256:f70e3b7e789e2bfbb8d5614615037ab73303647aa7f782cc442452c6289696d7 \
+    --hash=sha256:feb0c131d2e497842e968f13363ef5f065f61d2517be005328766bc00e28e4b8
     # via
     #   -c src/backend/requirements.txt
     #   -r src/backend/requirements.in
